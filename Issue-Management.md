@@ -1,6 +1,6 @@
 View open issues:
 
-https://github.com/optivem/platform-dotnetcore/issues
+[Open Issues](https://github.com/optivem/platform-dotnetcore/issues)
 
 View open issues with no project:
 
